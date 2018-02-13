@@ -1,1 +1,1 @@
-Welcome to the Time Series Classification Utility ([[TSCU]]) wiki page. The documentation is available on http://web.itu.edu.tr/huseyinkaya/tscu
+Welcome to the Time Series Classification Utility ([[TSCU]]) wiki page. A tutorial is available on http://timewarping.org/TSCU/doc/html/tscu_tutorial.html
